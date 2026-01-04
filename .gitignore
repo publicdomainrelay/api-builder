@@ -1,0 +1,5 @@
+.envrc
+.venv/
+test.*
+*.pyc
+.cache*/
